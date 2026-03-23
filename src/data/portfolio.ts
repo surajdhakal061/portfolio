@@ -20,9 +20,14 @@ export interface Project {
   featured?: boolean;
 }
 
+export interface Skill {
+  name: string;
+  icon: string;
+}
+
 export interface SkillCategory {
   name: string;
-  skills: string[];
+  skills: Skill[];
 }
 
 // ─── Hero ────────────────────────────────────────────────────
@@ -141,23 +146,45 @@ export const projects: Project[] = [
 export const skillCategories: SkillCategory[] = [
   {
     name: "Languages",
-    skills: ["Java", "Python", "SQL", "JavaScript"],
+    skills: [
+      { name: "Java", icon: "Coffee" },
+      { name: "Python", icon: "Terminal" },
+      { name: "SQL", icon: "Database" },
+      { name: "JavaScript", icon: "FileCode" },
+    ],
   },
   {
     name: "Frameworks",
-    skills: ["Spring Boot", "Spring Security", "React", "Express"],
+    skills: [
+      { name: "Spring Boot", icon: "Zap" },
+      { name: "Spring Security", icon: "ShieldCheck" },
+      { name: "React", icon: "Cpu" },
+      { name: "Express", icon: "FastForward" },
+    ],
   },
   {
     name: "Tools",
-    skills: ["Git", "Linux", "Docker"],
+    skills: [
+      { name: "Git", icon: "GitBranch" },
+      { name: "Linux", icon: "TerminalSquare" },
+      { name: "Docker", icon: "Box" },
+    ],
   },
   {
     name: "Databases",
-    skills: ["PostgreSQL"],
+    skills: [
+      { name: "PostgreSQL", icon: "Database" },
+      { name: "MySQL", icon: "Database" },
+      { name: "MongoDB", icon: "Database" },
+    ],
   },
   {
     name: "Other",
-    skills: ["Data Analysis with Python", "REST API Design", "Kafka"],
+    skills: [
+      { name: "Data Analysis", icon: "BarChart" },
+      { name: "REST API Design", icon: "Network" },
+      { name: "Kafka", icon: "MessageSquare" },
+    ],
   },
 ];
 

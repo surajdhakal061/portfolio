@@ -4,6 +4,39 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Section } from "../Section";
 import { skillCategories } from "@/data/portfolio";
+import { 
+  Coffee, 
+  Terminal, 
+  Database, 
+  FileCode, 
+  Zap, 
+  ShieldCheck, 
+  Cpu, 
+  FastForward, 
+  GitBranch, 
+  TerminalSquare, 
+  Box, 
+  BarChart, 
+  Network, 
+  MessageSquare 
+} from "lucide-react";
+
+const iconMap: Record<string, React.ElementType> = {
+  Coffee,
+  Terminal,
+  Database,
+  FileCode,
+  Zap,
+  ShieldCheck,
+  Cpu,
+  FastForward,
+  GitBranch,
+  TerminalSquare,
+  Box,
+  BarChart,
+  Network,
+  MessageSquare,
+};
 
 /**
  * Skills grouped by category with animated appearance.
@@ -31,14 +64,18 @@ export function Skills() {
               {category.name}
             </h3>
             <div className="flex flex-wrap gap-2">
-              {category.skills.map((skill) => (
-                <span
-                  key={skill}
-                  className="rounded-lg border border-border bg-muted px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:border-accent/30 hover:bg-accent/10 hover:text-accent"
-                >
-                  {skill}
-                </span>
-              ))}
+              {category.skills.map((skill) => {
+                const Icon = iconMap[skill.icon];
+                return (
+                  <span
+                    key={skill.name}
+                    className="flex items-center gap-1.5 rounded-lg border border-border bg-muted px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:border-accent/30 hover:bg-accent/10 hover:text-accent"
+                  >
+                    {Icon && <Icon className="h-3.5 w-3.5" />}
+                    {skill.name}
+                  </span>
+                );
+              })}
             </div>
           </motion.div>
         ))}
