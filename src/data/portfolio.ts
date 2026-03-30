@@ -166,6 +166,7 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "Spring Boot", icon: "Zap" },
       { name: "Spring Security", icon: "ShieldCheck" },
+      { name: "NestJS", icon: "Code" },
       { name: "React", icon: "Cpu" },
       { name: "Express", icon: "FastForward" },
     ],
