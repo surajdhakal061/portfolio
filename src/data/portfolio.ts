@@ -73,15 +73,15 @@ export const experiences: Experience[] = [
     company: "Wow Finstack Nepal",
     location: "Pokhara, Nepal",
     role: "Backend Developer",
-    period: "Apr 2025 – Present",
+    period: "Apr 2025 – Mar 2026",
     type: "full-time",
     highlights: [
-      "Building core banking & mobile banking backend infrastructure",
-      "Implemented JWT authentication with role-based access control (RBAC)",
-      "Designed and built biometric authentication system",
-      "Developed notification system (Email/SMS) with event-driven architecture",
-      "Built transaction settlement and reconciliation system",
-      "Integrated AWS services and document signing workflows",
+      "Developed and maintained core banking, mobile banking, and notification system modules using Spring Boot",
+      "Implemented secure JWT-based authentication with multi-tenant login and role-based access control (RBAC)",
+      "Designed and integrated biometric (fingerprint) login using challenge-response mechanism",
+      "Built asynchronous notification system for transaction events with Email and SMS alerts",
+      "Contributed to card transaction settlement processing ensuring accuracy and reliability",
+      "Integrated third-party digital document signing service with AWS storage and callback-based validation",
     ],
   },
   {
@@ -91,20 +91,20 @@ export const experiences: Experience[] = [
     period: "Aug 2025 – Oct 2025",
     type: "contract",
     highlights: [
-      "Automated two-party digital signature workflows using Moxo",
-      "Built financial data visualization APIs for AUM graphs and dashboards",
-      "Developed backend APIs powering client and advisor dashboards",
+      "Implemented automated two-party digital signature workflows using Moxo platform",
+      "Developed backend services for financial data processing and visualization (AUM graphs)",
+      "Built and optimized RESTful APIs for secure data retrieval and financial dashboards",
     ],
   },
   {
     company: "NexCode Technologies",
     location: "Pokhara, Nepal",
     role: "Frontend Developer Intern",
-    period: "2024",
+    period: "Apr 2024 – Aug 2024",
     type: "intern",
     highlights: [
-      "Gained hands-on experience with React and modern frontend development",
-      "Collaborated with backend teams on API integration",
+      "Contributed as a React Developer Intern in a remote work environment",
+      "Collaborated with backend teams on API integration and frontend development",
     ],
   },
 ];
@@ -112,31 +112,39 @@ export const experiences: Experience[] = [
 // ─── Projects ────────────────────────────────────────────────
 export const projects: Project[] = [
   {
+    title: "AuthSphere",
+    description:
+      "Enterprise-grade Identity and Access Management (IAM) system with JWT-based authentication, refresh token rotation, biometric login, email verification, session management, and account security features including rate limiting and replay protection.",
+    techStack: ["Java", "Spring Boot", "Spring Security", "JWT", "PostgreSQL"],
+    github: "https://github.com/surajdhakal061",
+    featured: true,
+  },
+  {
     title: "NotiMe",
     description:
-      "Kafka-based distributed notification system with microservices architecture, email delivery with retry mechanisms, and Dockerized deployment. Features REST APIs with pagination and filtering.",
-    techStack: ["Java", "Spring Boot", "Kafka", "Docker", "PostgreSQL"],
+      "Kafka-based distributed notification system with microservices architecture, email delivery with retry mechanisms, and Dockerized deployment. Features REST APIs with pagination, filtering, and reliable message processing.",
+    techStack: ["Java", "Spring Boot", "Kafka", "Docker", "PostgreSQL", "SMTP"],
     github: "https://github.com/surajdhakal061",
     featured: true,
   },
   {
     title: "Second Opinion",
     description:
-      "Brain tumor classification system achieving 96% accuracy using Vision Transformer (ViT) model. Full-stack application with React frontend and FastAPI backend.",
+      "Brain tumor classification system achieving 96% accuracy using Vision Transformer (ViT) model. Full-stack application with React frontend and FastAPI backend for medical image analysis.",
     techStack: ["Python", "FastAPI", "React", "ViT", "TensorFlow"],
     github: "https://github.com/surajdhakal061",
   },
   {
     title: "BuyBye",
     description:
-      "Full-stack e-commerce platform with user authentication, product catalog, shopping cart, and order management.",
-    techStack: ["React", "Node.js", "Express", "MongoDB"],
+      "Full-stack e-commerce platform with user authentication, product catalog, shopping cart, and order management. Features Redux state management and MongoDB integration.",
+    techStack: ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB", "Bootstrap"],
     github: "https://github.com/surajdhakal061",
   },
   {
     title: "E-Nirakshan",
     description:
-      "Road condition tracking application with speech-to-text features for real-time infrastructure reporting.",
+      "Public road progress tracking and review application with text-to-speech and speech-to-text capabilities for infrastructure reporting and accessibility.",
     techStack: ["React Native", "FastAPI", "Python", "Speech-to-Text"],
     github: "https://github.com/surajdhakal061",
   },
