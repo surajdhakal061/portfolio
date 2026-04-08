@@ -8,7 +8,7 @@ export interface Experience {
   role: string;
   period: string;
   highlights: string[];
-  type: "full-time" | "contract" | "intern";
+  type: "full-time" | "contract" | "intern" | "freelance";
 }
 
 export interface Project {
@@ -88,7 +88,7 @@ export const experiences: Experience[] = [
     company: "KairosWealth Singapore",
     location: "Remote",
     role: "Backend Developer",
-    period: "Aug 2025 – Oct 2025",
+    period: "Aug 2025 – Nov 2025",
     type: "contract",
     highlights: [
       "Implemented automated two-party digital signature workflows using Moxo platform",
@@ -98,13 +98,13 @@ export const experiences: Experience[] = [
   },
   {
     company: "NexCode Technologies",
-    location: "Pokhara, Nepal",
-    role: "Frontend Developer Intern",
+    location: "Bharatpur, Nepal (Remote)",
+    role: "Backend Developer Intern",
     period: "Apr 2024 – Aug 2024",
     type: "intern",
     highlights: [
-      "Contributed as a React Developer Intern in a remote work environment",
-      "Collaborated with backend teams on API integration and frontend development",
+      "Developed REST APIs using NestJS following scalable architecture patterns",
+      "Handled request validation, routing, and business logic implementation.",
     ],
   },
 ];
