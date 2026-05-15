@@ -1,7 +1,6 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
 import { Sun, Moon } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -10,20 +9,13 @@ import { motion, AnimatePresence } from "framer-motion";
  */
 export function ThemeToggle() {
   const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
 
-  useEffect(() => setMounted(true), []);
-
-  if (!mounted) {
-    return <div className="h-9 w-9" />;
-  }
-
-  const isDark = theme === "dark";
+  const isDark = theme !== "light";
 
   return (
     <button
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className="relative flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-card transition-colors hover:bg-muted"
+      className="terminal-button relative flex h-9 w-9 items-center justify-center rounded-none transition-colors"
       aria-label="Toggle theme"
     >
       <AnimatePresence mode="wait" initial={false}>

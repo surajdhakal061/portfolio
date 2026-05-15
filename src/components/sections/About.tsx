@@ -41,7 +41,7 @@ export function About() {
               href="/resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-medium text-accent transition-colors hover:text-accent/80"
+              className="terminal-link inline-flex items-center gap-2 text-sm font-medium transition-colors"
             >
               <Download className="h-4 w-4" />
               Download Full CV
@@ -59,11 +59,11 @@ export function About() {
                 initial={{ opacity: 0, x: 20 }}
                 animate={isInView ? { opacity: 1, x: 0 } : {}}
                 transition={{ duration: 0.4, delay: 0.3 + i * 0.1 }}
-                className="group rounded-xl border border-border bg-card p-5 transition-all hover:border-accent/30 hover:shadow-sm"
+                className="group rounded-none border border-border bg-card p-5 transition-all hover:border-accent/40 hover:shadow-sm"
               >
                 <div className="mb-2 flex items-center gap-3">
                   {Icon && (
-                    <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-accent/10 text-accent transition-colors group-hover:bg-accent/20">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-none border border-border bg-muted text-accent transition-colors group-hover:bg-accent/10">
                       <Icon className="h-4 w-4" />
                     </div>
                   )}

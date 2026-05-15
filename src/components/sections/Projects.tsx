@@ -26,13 +26,13 @@ export function Projects() {
             initial={{ opacity: 0, y: 30 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.5, delay: 0.2 + i * 0.1 }}
-            className={`group relative overflow-hidden rounded-xl border border-border bg-card transition-all hover:border-accent/30 hover:shadow-md ${
+            className={`group relative overflow-hidden rounded-none border border-border bg-card transition-all hover:border-accent/40 hover:shadow-md ${
               project.featured ? "sm:col-span-2" : ""
             }`}
           >
             {/* Featured badge */}
             {project.featured && (
-              <div className="absolute right-4 top-4 z-10 flex items-center gap-1 rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
+              <div className="absolute right-4 top-4 z-10 flex items-center gap-1 rounded-none border border-border bg-muted px-3 py-1 text-xs font-medium text-accent">
                 <Star className="h-3 w-3" />
                 Featured
               </div>
@@ -54,7 +54,7 @@ export function Projects() {
                 {project.techStack.map((tech) => (
                   <span
                     key={tech}
-                    className="rounded-md border border-border bg-muted px-2.5 py-0.5 text-xs font-medium text-muted-foreground"
+                    className="rounded-none border border-border bg-muted px-2.5 py-0.5 text-xs font-medium text-muted-foreground"
                   >
                     {tech}
                   </span>

@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Suraj Dhakal — Backend Engineer",
+  title: "Suraj Dhakal // RPG Terminal",
   description:
-    "Backend developer specializing in Java, Spring Boot, Spring Security, JWT authentication, REST APIs, and scalable system design. Based in Pokhara, Nepal.",
+    "An interactive terminal portfolio for Suraj Dhakal, backend engineer focused on Java, Spring Boot, secure APIs, and scalable systems.",
   keywords: [
     "Suraj Dhakal",
     "Backend Engineer",
@@ -27,9 +27,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Suraj Dhakal" }],
   openGraph: {
-    title: "Suraj Dhakal — Backend Engineer",
-    description:
-      "Building secure, scalable backend systems and event-driven architectures.",
+    title: "Suraj Dhakal // RPG Terminal",
+    description: "Building secure, scalable backend systems in an interactive retro terminal.",
     type: "website",
   },
 };

@@ -30,12 +30,12 @@ export interface SkillCategory {
   skills: Skill[];
 }
 
-// ─── Hero ────────────────────────────────────────────────────
+// ─── Hero Section
 export const hero = {
   name: "Suraj Dhakal",
-  title: "Backend Engineer | Java | Spring Boot",
+  title: "Backend Engineer :: Java :: Spring Boot",
   tagline:
-    "Building secure, scalable backend systems and event-driven architectures.",
+    "Building secure, scalable backend systems and event-driven architectures from a terminal-inspired command line.",
   cta: {
     primary: { label: "View Projects", href: "#projects" },
     secondary: { label: "Contact Me", href: "#contact" },
@@ -73,7 +73,7 @@ export const experiences: Experience[] = [
     company: "Wow Finstack Nepal",
     location: "Pokhara, Nepal",
     role: "Backend Developer",
-    period: "Apr 2025 – Mar 2026",
+    period: "Apr 2025 – Apr 2026",
     type: "full-time",
     highlights: [
       "Developed and maintained core banking, mobile banking, and notification system modules using Spring Boot",
@@ -201,7 +201,7 @@ export const skillCategories: SkillCategory[] = [
 export const contact = {
   email: "surajdhakal061@gmail.com",
   phones: ["+977-9804549290", "+977-9768021207"],
-  location: "Pokhara, Nepal",
+  location: "Lalitpur, Nepal",
   social: {
     github: "https://github.com/surajdhakal061",
     linkedin: "https://www.linkedin.com/in/suraj-dhakal-a0978a282/",
@@ -226,6 +226,12 @@ export const currentlyWorkingOn = [
     description: "Building scalable banking and financial system backends with Spring Boot.",
     icon: "Server",
   },
+  {
+    title: "Cloud and Devops",
+    description: "Learning AWS services and Docker for modern application deployment and scalability.",
+    icon: "Cloud",
+  }
+
 ] as const;
 
 // ─── Navigation ──────────────────────────────────────────────

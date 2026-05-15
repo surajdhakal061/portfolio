@@ -58,7 +58,7 @@ export function Skills() {
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.4, delay: 0.2 + i * 0.1 }}
-            className="rounded-xl border border-border bg-card p-5"
+            className="rounded-none border border-border bg-card p-5"
           >
             <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-accent">
               {category.name}
@@ -69,7 +69,7 @@ export function Skills() {
                 return (
                   <span
                     key={skill.name}
-                    className="flex items-center gap-1.5 rounded-lg border border-border bg-muted px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:border-accent/30 hover:bg-accent/10 hover:text-accent"
+                    className="flex items-center gap-1.5 rounded-none border border-border bg-muted px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:border-accent/40 hover:bg-accent/10 hover:text-accent"
                   >
                     {Icon && <Icon className="h-3.5 w-3.5" />}
                     {skill.name}

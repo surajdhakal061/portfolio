@@ -46,21 +46,21 @@ export function Contact() {
               href={`mailto:${contact.email}`}
               className="group flex items-center gap-3 text-muted-foreground transition-colors hover:text-foreground"
             >
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent transition-colors group-hover:bg-accent/20">
+              <div className="flex h-10 w-10 items-center justify-center rounded-none border border-border bg-muted text-accent transition-colors group-hover:bg-accent/10">
                 <Mail className="h-4 w-4" />
               </div>
               <span className="text-sm">{contact.email}</span>
             </a>
             {contact.phones.map((phone, index) => (
               <div key={index} className="flex items-center gap-3 text-muted-foreground">
-                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent">
+                <div className="flex h-10 w-10 items-center justify-center rounded-none border border-border bg-muted text-accent">
                   <Phone className="h-4 w-4" />
                 </div>
                 <span className="text-sm">{phone}</span>
               </div>
             ))}
             <div className="flex items-center gap-3 text-muted-foreground">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent">
+              <div className="flex h-10 w-10 items-center justify-center rounded-none border border-border bg-muted text-accent">
                 <MapPin className="h-4 w-4" />
               </div>
               <span className="text-sm">{contact.location}</span>
@@ -73,7 +73,7 @@ export function Contact() {
               href={contact.social.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-card text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              className="flex h-10 w-10 items-center justify-center rounded-none border border-border bg-card text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
               aria-label="GitHub"
             >
               <Github className="h-5 w-5" />
@@ -82,7 +82,7 @@ export function Contact() {
               href={contact.social.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-card text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              className="flex h-10 w-10 items-center justify-center rounded-none border border-border bg-card text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
               aria-label="LinkedIn"
             >
               <Linkedin className="h-5 w-5" />
@@ -106,7 +106,7 @@ export function Contact() {
               setFormData({ ...formData, name: e.target.value })
             }
             required
-            className="rounded-xl border border-border bg-card px-4 py-3 text-sm text-foreground placeholder-muted-foreground outline-none transition-colors focus:border-accent"
+            className="rounded-none border border-border bg-card px-4 py-3 text-sm text-foreground placeholder-muted-foreground outline-none transition-colors focus:border-accent"
           />
           <input
             type="email"
@@ -116,7 +116,7 @@ export function Contact() {
               setFormData({ ...formData, email: e.target.value })
             }
             required
-            className="rounded-xl border border-border bg-card px-4 py-3 text-sm text-foreground placeholder-muted-foreground outline-none transition-colors focus:border-accent"
+            className="rounded-none border border-border bg-card px-4 py-3 text-sm text-foreground placeholder-muted-foreground outline-none transition-colors focus:border-accent"
           />
           <textarea
             placeholder="Your Message"
@@ -126,12 +126,12 @@ export function Contact() {
               setFormData({ ...formData, message: e.target.value })
             }
             required
-            className="resize-none rounded-xl border border-border bg-card px-4 py-3 text-sm text-foreground placeholder-muted-foreground outline-none transition-colors focus:border-accent"
+            className="resize-none rounded-none border border-border bg-card px-4 py-3 text-sm text-foreground placeholder-muted-foreground outline-none transition-colors focus:border-accent"
           />
           <button
             type="submit"
             disabled={submitted}
-            className="flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3 text-sm font-medium text-accent-foreground transition-all hover:shadow-lg hover:shadow-accent/25 disabled:opacity-70"
+            className="terminal-button flex items-center justify-center gap-2 rounded-none px-6 py-3 text-sm font-medium text-foreground transition-all disabled:opacity-70"
           >
             {submitted ? (
               "Message Sent ✓"

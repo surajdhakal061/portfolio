@@ -52,7 +52,7 @@ export function Experience() {
                 </div>
 
                 {/* Card */}
-                <div className="rounded-xl border border-border bg-card p-6 transition-all hover:border-accent/30 hover:shadow-sm">
+                <div className="rounded-none border border-border bg-card p-6 transition-all hover:border-accent/40 hover:shadow-sm">
                   <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
                     <div>
                       <h3 className="text-lg font-semibold text-foreground">
@@ -64,7 +64,7 @@ export function Experience() {
                     </div>
                     <div className="flex items-center gap-2">
                       <span
-                        className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium ${typeBadgeColors[exp.type]}`}
+                        className={`inline-flex items-center gap-1.5 rounded-none px-2.5 py-1 text-xs font-medium ${typeBadgeColors[exp.type]}`}
                       >
                         {Icon && <Icon className="h-3 w-3" />}
                         {exp.type === "full-time"
