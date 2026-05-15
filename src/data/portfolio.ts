@@ -67,6 +67,9 @@ export const about = {
   ],
 } as const;
 
+// Age 
+export const age = 22;
+
 // ─── Experience ──────────────────────────────────────────────
 export const experiences: Experience[] = [
   {

@@ -19,6 +19,7 @@ import {
   projects,
   skillCategories,
   currentlyWorkingOn,
+  age
 } from "@/data/portfolio";
 
 type EntryKind = "system" | "command" | "output";
@@ -171,7 +172,7 @@ export function TerminalPortfolio() {
         ),
       });
     } else if (command === "stats") {
-      const level = 18 + experiences.length * 2;
+      const level = age;
       const xp = projects.length * 240 + skillCategories.length * 110;
       addEntry({
         kind: "output",
@@ -182,7 +183,7 @@ export function TerminalPortfolio() {
                 ["Class", "Backend Mage"],
                 ["Level", String(level)],
                 ["XP", `${xp} / ${xp + 600}`],
-                ["Realm", "Pokhara, Nepal"],
+                ["Realm", "Lalitpur, Nepal"],
               ].map(([label, value]) => (
                 <div key={label} className="terminal-panel border border-border px-3 py-2">
                   <div className="text-xs uppercase tracking-[0.24em] text-muted-foreground">{label}</div>
