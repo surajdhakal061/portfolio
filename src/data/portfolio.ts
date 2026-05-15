@@ -200,7 +200,7 @@ export const skillCategories: SkillCategory[] = [
 // ─── Contact & Social ────────────────────────────────────────
 export const contact = {
   email: "surajdhakal061@gmail.com",
-  phone: "+977-9804549290",
+  phones: ["+977-9804549290", "+977-9768021207"],
   location: "Pokhara, Nepal",
   social: {
     github: "https://github.com/surajdhakal061",

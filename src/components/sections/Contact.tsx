@@ -51,12 +51,14 @@ export function Contact() {
               </div>
               <span className="text-sm">{contact.email}</span>
             </a>
-            <div className="flex items-center gap-3 text-muted-foreground">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent">
-                <Phone className="h-4 w-4" />
+            {contact.phones.map((phone, index) => (
+              <div key={index} className="flex items-center gap-3 text-muted-foreground">
+                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent">
+                  <Phone className="h-4 w-4" />
+                </div>
+                <span className="text-sm">{phone}</span>
               </div>
-              <span className="text-sm">{contact.phone}</span>
-            </div>
+            ))}
             <div className="flex items-center gap-3 text-muted-foreground">
               <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent">
                 <MapPin className="h-4 w-4" />
