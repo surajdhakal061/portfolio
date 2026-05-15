@@ -59,7 +59,7 @@ const inventoryItems = [
 function createBootLog(): TerminalEntry[] {
   return [
     { id: 1, kind: "system", content: "boot complete :: guild console online" },
-    { id: 2, kind: "system", content: "realm sync :: Pokhara, Nepal" },
+    { id: 2, kind: "system", content: "realm sync :: Lalitpur, Nepal" },
     { id: 3, kind: "system", content: "type help to open the command codex" },
   ];
 }
