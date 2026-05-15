@@ -3,11 +3,10 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Download } from "lucide-react";
-import { ThemeToggle } from "./ThemeToggle";
 import { navLinks } from "@/data/portfolio";
 
 /**
- * Sticky navigation bar with mobile menu, theme toggle, and resume download.
+ * Sticky navigation bar with mobile menu and resume download.
  */
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -40,7 +39,6 @@ export function Navbar() {
         </div>
 
         <div className="flex items-center gap-3">
-          <ThemeToggle />
           <a
             href="/resume.pdf"
             target="_blank"
